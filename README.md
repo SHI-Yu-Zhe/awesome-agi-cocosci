@@ -2265,6 +2265,8 @@ We applied our framework to three visual recognition tasks, namely, image classi
 
 * [Age-of-acquisition ratings for 30,000 English words](https://link.springer.com/article/10.3758/s13428-012-0210-4) - ***Behavior Research Methods***, 2012. [[All Versions](https://scholar.google.com/scholar?cluster=6752414178722956940&hl=en&as_sdt=0,5)]. [[Project](http://crr.ugent.be/archives/806)]. A database for age-of-acquisition ratings for over 30k English words.
 
+* [Zero-shot World Models Are Developmentally Efficient Learners](https://arxiv.org/abs/2604.10333) - 2026. [[All Versions](https://scholar.google.com/scholar?cluster=1077158183028190979&hl=en&as_sdt=0,5)]. [[Project](https://github.com/awwkl/ZWM)]. A world model trained on one child’s first-person video develops different physical reasoning skills at different stages of learning.
+
 *[Back to Top](#c)
 
 
